@@ -24,7 +24,10 @@ if sys.platform.startswith('win'):
     from keyring.backends.Windows import WinVaultKeyring
 if sys.platform.startswith('darwin'):
     import keyring.backends
-    from keyring.backends.OS_X import Keyring
+    try:
+        from keyring.backends.macOS import Keyring
+    except ImportError:
+        from keyring.backends.OS_X import Keyring
 
 if __debug__:
     from sidetrack import log

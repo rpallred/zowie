@@ -23,6 +23,6 @@ sidetrack       == 2.0.1
 # The following are needed by the py-applescript module, but because the
 # py-applescript module doesn't have a requirements.txt, installation via pip
 # ends up missing these dependencies.
-pyobjc-core                      == 9.0.1
-pyobjc-framework-AppleScriptKit  == 9.0.1
-pyobjc-framework-AppleScriptObjC == 9.0.1
+pyobjc-core                      >= 9.0.1
+pyobjc-framework-AppleScriptKit  >= 9.0.1
+pyobjc-framework-AppleScriptObjC >= 9.0.1
